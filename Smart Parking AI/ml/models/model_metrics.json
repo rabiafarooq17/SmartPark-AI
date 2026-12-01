@@ -1,0 +1,42 @@
+{
+    "model_type": "RandomForestRegressor",
+    "dataset_records": 5764,
+    "train_samples": 4611,
+    "test_samples": 1153,
+    "metrics": {
+        "random_forest": {
+            "mae": 0.0359,
+            "rmse": 0.0475,
+            "r2_score": 0.9775,
+            "error_percentage": 3.59
+        },
+        "baseline": {
+            "mae": 0.2931,
+            "rmse": 0.317,
+            "r2_score": -0.0011,
+            "error_percentage": 29.31
+        },
+        "mae_improvement_pct": 87.74
+    },
+    "feature_importances": {
+        "hour_of_day": 0.9089,
+        "day_of_week": 0.0465,
+        "is_weekend": 0.0215,
+        "total_slots": 0.0096,
+        "area_code_A": 0.0043,
+        "weather_condition_Rainy": 0.0034,
+        "area_code_B": 0.0016,
+        "area_code_D": 0.0013,
+        "area_code_C": 0.0011,
+        "weather_condition_Clear": 0.0009,
+        "weather_condition_Cloudy": 0.0008
+    },
+    "feature_columns": [
+        "hour_of_day",
+        "day_of_week",
+        "is_weekend",
+        "area_code",
+        "weather_condition",
+        "total_slots"
+    ]
+}

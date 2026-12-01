@@ -1,0 +1,15 @@
+# Core Web & UI Framework
+streamlit>=1.35.0
+
+# Data Processing & Numerical Computing
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Machine Learning & Analytics
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+plotly>=5.20.0
+
+# Environment & API Communication
+python-dotenv>=1.0.1
+requests>=2.31.0
